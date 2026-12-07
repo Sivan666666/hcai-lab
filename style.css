@@ -110,6 +110,11 @@ body[data-page=index] .minimal-home{position:relative;isolation:isolate;overflow
 /* Two research themes with the same compact video-and-paper rows. */
 .highlight-category{border-top:1px solid #d8dadd;padding-top:26px}
 .highlight-category+.highlight-category{margin-top:60px}
-.highlight-category-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;font-size:25px;font-weight:500;line-height:1.35;letter-spacing:-.015em;margin:0 0 30px}
+.highlight-category-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 18px;font-size:25px;font-weight:700;line-height:1.35;letter-spacing:-.015em;margin:0 0 30px}
 .highlight-category-translation{font-size:17px;font-weight:400;color:#606060;letter-spacing:0}
 @media(max-width:650px){.highlight-category{padding-top:22px}.highlight-category+.highlight-category{margin-top:42px}.highlight-category-title{font-size:23px;margin-bottom:24px}.highlight-category-translation{font-size:16px}}
+
+/* Indent project rows beneath their category headings. */
+.highlight-category>.home-project-list{padding-left:36px}
+@media(max-width:850px){.highlight-category>.home-project-list{padding-left:24px}}
+@media(max-width:650px){.highlight-category>.home-project-list{padding-left:14px}}
