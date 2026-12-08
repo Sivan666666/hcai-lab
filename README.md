@@ -22,3 +22,5 @@ Research papers use the four categories in `publications.js`; homepage selection
 The StairMaster highlight is an 11-second excerpt (00:00–00:11) of the official project video at https://sivan666666.github.io/StairMaster/static/videos/submit_video3.mp4, encoded at 1280×720 without audio for muted looping playback.
 
 The I2O2I-Nav highlight is a 30-second excerpt (01:32–02:02) of https://i2o2i-nav.github.io/assets/videos/navigation-demo.mp4. It shows the project’s trajectory-following demonstration, not a MODULAR-Agent evaluation rollout; original playback-speed labels are retained. `researchVisible: false` hides a paper only from Research while allowing homepage highlights.
+
+The header logo uses the user-selected artwork shared at https://chatgpt.com/s/m_6b17f8d6c90c8191a04eaa37ac09b103. `assets/hcai-logo.svg` embeds the original preview image and frames the wordmark without the preview letterboxing.
