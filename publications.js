@@ -100,7 +100,7 @@ const publications = [
     "project": "https://video2doortraversal.github.io/",
     "image": "assets/papers/video2door.webp",
     "imageAlt": "Figure 1",
-    "category": "navigation"
+    "category": "manipulation"
   },
   {
     "id": "tracegs",

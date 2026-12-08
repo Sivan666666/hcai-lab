@@ -263,10 +263,10 @@ function render(){
  const groupGallery=`<section class="group-gallery" aria-label="${lang==='en'?'Lab group photos':'实验室合照'}"><div class="highlight-grid" tabindex="0" role="region" aria-label="${lang==='en'?'Group photo carousel':'合照轮播'}">${[1,2,3].map(i=>`<img src="assets/group/${i}.webp" width="1707" height="1280" alt="${lang==='en'?'HCAI LAB group photo':'HCAI LAB 团队合照'} ${i}" draggable="false">`).join('')}</div><div class="highlight-dots">${[1,2,3].map(i=>`<button type="button" data-slide="${i-1}" aria-label="${lang==='en'?'Show photo':'查看合照'} ${i}" aria-pressed="${i===2}"><span></span></button>`).join('')}</div></section>`;
  const demoVideo=(i,label)=>{const asset=typeof i==='string'?i:i===6?'video2door-overview':`feishu-${i}`;return `<video autoplay muted loop playsinline preload="metadata" poster="assets/highlights/${asset}.jpg" aria-label="${label}"><source src="assets/highlights/${asset}.mp4" type="video/mp4"></video>`};
  const highlightsByCategory={
-  manipulation:[{video:4,paperId:'spinsoft'},{video:5,paperId:'simweaver'},{paperId:'rgbench'}],
+  manipulation:[{video:4,paperId:'spinsoft'},{video:5,paperId:'simweaver'},{video:6,paperId:'video2door'},{paperId:'rgbench'}],
   locomotion:[{video:2,paperId:'acromimic'},{video:'stairmaster',paperId:'stairmaster'}],
-  navigation:[{paperId:'i2o2i'},{video:6,paperId:'video2door'}],
-  application:[{paperId:'geov2v'},{paperId:'aads'},{paperId:'facescape'}]
+  navigation:[{paperId:'i2o2i'}],
+  application:[]
  };
  const highlightGroups=researchCategories.map(c=>({...c,items:highlightsByCategory[c.id]}));
  const highlightRow=item=>{const pub=publications.find(p=>p.id===item.paperId);return `<article class="home-project"><div class="home-project-media${item.video?'':' home-project-figure'}">${item.video?demoVideo(item.video,pub.title):`<a href="${pub.project||pub.paper}" target="_blank" rel="noopener noreferrer"><img src="${pub.image}" alt="${pub.imageAlt}" loading="lazy"></a>`}</div><div class="home-project-info"><h4>${ext(pub.paper,pub.title)}</h4>${pub.authors?.length?`<p class="home-project-authors">${pub.authors.join(', ')}</p>`:''}${pub.venue?`<p class="home-project-venue">${pub.venue}${pub.year?' · '+pub.year:''}</p>`:''}<div class="project-links">${[[pub.paper,lang==='en'?'Paper':'论文'],[pub.project,lang==='en'?'Webpage':'项目主页'],[pub.code,lang==='en'?'Code':'代码']].filter(([url])=>url).map(([url,label])=>ext(url,label)).join('')}</div></div></article>`};
