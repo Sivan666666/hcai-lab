@@ -67,6 +67,8 @@ body[data-page=index] .minimal-home{position:relative;isolation:isolate;overflow
 .lab-wordmark{font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif;font-size:28px;font-weight:500;line-height:1.2;letter-spacing:0;color:#171717;white-space:nowrap}
 .minimal-controls{margin-left:auto}
 .project-row-text{grid-template-columns:1fr}
+#fabricbench .project-image{height:auto;overflow:visible}
+#fabricbench .project-image img{height:auto}
 @media(max-width:1500px){.header-brand{gap:24px}.header-brand .official-identity{width:380px;flex-basis:380px}.lab-wordmark{font-size:24px}.minimal-header nav{gap:22px}.minimal-controls{gap:22px}}
 @media(max-width:1200px){.minimal-header{flex-wrap:wrap;gap:18px}.header-brand{width:100%;justify-content:flex-start}.minimal-controls{width:100%;justify-content:flex-end}.header-brand .official-identity{width:420px;flex-basis:420px}}
 @media(max-width:850px){.minimal-header{display:flex;flex-direction:column;align-items:stretch}.header-brand .official-identity{width:55%;flex-basis:55%;min-width:0}.lab-wordmark{font-size:22px}.minimal-controls{justify-content:space-between}}
