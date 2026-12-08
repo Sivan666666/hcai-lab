@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="304" height="74" viewBox="0 0 304 74" role="img" aria-labelledby="title desc"><title id="title">HCAI LAB</title><desc id="desc">Human-Centered AI Lab. A human figure centered within an open red frame.</desc><g fill="none" stroke="#A51D36" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
- <path d="M19 10H12a4 4 0 0 0-4 4v44a4 4 0 0 0 4 4h7"/>
- <path d="M49 10h7a4 4 0 0 1 4 4v44a4 4 0 0 1-4 4h-7"/>
- <path d="M21 51v-2a13 13 0 0 1 26 0v2"/>
-</g><circle cx="34" cy="25" r="6.5" fill="#A51D36"/><path d="M86 0V655H186V386H471V655H571V0H471V299H186V0Z" transform="translate(84.000 43) scale(0.044000 -0.044000)" fill="#20292D"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="74" viewBox="0 0 304 74" role="img" aria-labelledby="title desc"><title id="title">HCAI LAB</title><desc id="desc">Human-Centered AI Lab. A geometric robot head with an antenna and paired vision sensors.</desc><g fill="none" stroke="#A51D36" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M34 12v9M19 21h30l8 8v25l-8 8H19l-8-8V29Z"/>
+ <path d="M4 35v14M64 35v14M26 52h16"/>
+</g><circle cx="34" cy="8" r="4" fill="#A51D36"/>
+<rect x="21" y="34" width="7" height="10" rx="2.5" fill="#20292D"/>
+<rect x="40" y="34" width="7" height="10" rx="2.5" fill="#20292D"/>
+<path d="M86 0V655H186V386H471V655H571V0H471V299H186V0Z" transform="translate(84.000 43) scale(0.044000 -0.044000)" fill="#20292D"/>
 <path d="M343 -12Q260 -12 193.5 27.5Q127 67 88.5 143.0Q50 219 50 326Q50 406 72.5 469.5Q95 533 135.5 577.0Q176 621 229.5 644.0Q283 667 345 667Q406 667 453.0 643.0Q500 619 530 585L476 524Q451 551 419.0 565.5Q387 580 348 580Q291 580 247.0 549.0Q203 518 178.0 462.0Q153 406 153 329Q153 250 177.0 193.5Q201 137 245.5 106.5Q290 76 349 76Q394 76 428.5 93.0Q463 110 492 141L543 82Q504 37 454.5 12.5Q405 -12 343 -12Z" transform="translate(113.908 43) scale(0.044000 -0.044000)" fill="#20292D"/>
 <path d="M0 0 218 655H333L551 0H445L338 357Q321 411 306.0 465.5Q291 520 276 576H272Q258 520 242.5 465.5Q227 411 210 357L102 0ZM122 188V267H427V188Z" transform="translate(140.120 43) scale(0.044000 -0.044000)" fill="#20292D"/>
 <path d="M86 0V655H186V0Z" transform="translate(165.364 43) scale(0.044000 -0.044000)" fill="#20292D"/><path d="M86 0V655H186V85H465V0Z" transform="translate(190.376 43) scale(0.032000 -0.032000)" fill="#A51D36"/>
