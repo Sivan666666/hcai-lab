@@ -23,4 +23,4 @@ The StairMaster highlight is an 11-second excerpt (00:00–00:11) of the officia
 
 The I2O2I-Nav highlight is a 30-second excerpt (01:32–02:02) of https://i2o2i-nav.github.io/assets/videos/navigation-demo.mp4. It shows the project’s trajectory-following demonstration, not a MODULAR-Agent evaluation rollout; original playback-speed labels are retained. `researchVisible: false` hides a paper only from Research while allowing homepage highlights.
 
-The header logo uses the user-selected artwork shared at https://chatgpt.com/s/m_6b17f8d6c90c8191a04eaa37ac09b103. `assets/hcai-logo.svg` embeds the original preview image and frames the wordmark without the preview letterboxing.
+The header logo retains the red/black, two-line composition selected at https://chatgpt.com/s/m_6b17f8d6c90c8191a04eaa37ac09b103. Its typography was subsequently rounded with Nunito (800/500), rendered as vector outlines in `assets/hcai-logo.svg`; the font and OFL license are in `assets/fonts/`. Institutional and lab marks share a responsive visual height.
