@@ -1,5 +1,32 @@
 const publications = [
   {
+    "id": "fabricbench",
+    "title": "FabricBench: A Standardized Policy Benchmark for Bimanual Fabric Manipulation with a Contact-Driven Deformable Simulator",
+    "authors": [
+      "Wenkang Hu",
+      "Haoran Wang",
+      "Liu Liu",
+      "Wenchao Huang",
+      "Yiji Chen",
+      "Mengao Zhao",
+      "Xincheng Tang",
+      "Zhengjie Shu",
+      "Lai Jiang",
+      "Wei Li",
+      "Zhendong Wang",
+      "Zhizhong Su",
+      "Huamin Wang",
+      "Ruigang Yang"
+    ],
+    "venue": "arXiv preprint",
+    "year": 2026,
+    "paper": "https://arxiv.org/abs/2611.31577",
+    "project": "https://fabricbench.github.io/",
+    "image": "assets/papers/fabricbench.webp",
+    "imageAlt": "Two simulated robot arms manipulating a piece of fabric on a table",
+    "category": "manipulation"
+  },
+  {
     "id": "acromimic",
     "title": "AcroMimic: Learning Humanoid Acrobatics on Trampoline through Coupled Robot-Environment Dynamics",
     "authors": [],
