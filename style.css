@@ -153,3 +153,10 @@ body.photo-preview-open{overflow:hidden}
 .photo-lightbox-close:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .news-gallery a{cursor:zoom-in}
 @media(max-width:650px){.photo-lightbox{padding:76px 16px 24px}.photo-lightbox-close{top:16px;right:16px}}
+
+/* A vector lab identity, sized to sit beside the institutional marks. */
+.header-brand .lab-wordmark{display:block;flex:0 0 280px;width:280px;max-width:100%;line-height:0}
+.lab-wordmark img{display:block;width:100%;height:auto}
+@media(max-width:1500px){.header-brand .lab-wordmark{flex-basis:248px;width:248px}}
+@media(max-width:850px){.header-brand .lab-wordmark{flex:0 1 248px;min-width:0}}
+@media(max-width:550px){.header-brand .lab-wordmark{flex:none;width:248px}}
