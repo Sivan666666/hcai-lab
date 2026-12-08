@@ -13,6 +13,10 @@ Website: https://sivan666666.github.io/hcai-lab/
 
 GitHub Pages publishes the root of the `main` branch. Push changes to `main` to update the website. `.nojekyll` keeps this a plain static site.
 
-Preview locally with `python -m http.server 4173`.
+Preview locally with `python3 -m http.server 4173`.
 
 Research figures and videos belong to their respective authors. Institutional branding belongs to Shanghai Jiao Tong University and its Global Institute of Future Technology.
+
+Research papers use the four categories in `publications.js`; homepage selections are configured in `app.js`. News photos open in a dismissible in-page dialog.
+
+The StairMaster highlight is an 11-second excerpt (00:00–00:11) of the official project video at https://sivan666666.github.io/StairMaster/static/videos/submit_video3.mp4, encoded at 1280×720 without audio for muted looping playback.

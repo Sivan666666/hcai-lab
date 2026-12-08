@@ -204,6 +204,12 @@ const labNews={
   photos:['Team members with the delivery robot','Live robot manipulation demonstration','Visitors speaking with the team','The team being interviewed by the media']
  }
 };
+const researchCategories=[
+ {id:'manipulation',title:'Manipulation',zh:'操作'},
+ {id:'locomotion',title:'Locomotion',zh:'运动'},
+ {id:'navigation',title:'Navigation',zh:'导航'},
+ {id:'application',title:'Application',zh:'应用'}
+];
 const pageNames=['index','people','research','news','contact'];
 const page=pageNames.includes(document.body.dataset.page)?document.body.dataset.page:'index';
 let lang=new URLSearchParams(location.search).get('lang');
@@ -218,33 +224,47 @@ function render(){
 
  if(page==='people')content=`<div class="page-intro"><h1>${t.peopleTitle}</h1></div><article class="person-profile"><div><img class="portrait" src="assets/ruigang-yang.jpg" alt="${t.name}"></div><div><div class="eyebrow director-label">${t.lead}</div><h2 class="person-name">${t.name}<span class="chinese-name">${t.otherName}</span></h2><p class="role director-role">${t.role}</p><p class="fellow">IEEE Fellow</p><p>${t.bio}</p></div></article><section class="faculty-section"><h2>${t.facultyHeading}</h2><article class="person-profile faculty-profile"><div><img class="portrait" src="assets/chenggang-wang.png" alt="${t.wangName}" loading="lazy"></div><div><h3 class="person-name">${t.wangName}<span class="chinese-name">${t.wangOtherName}</span></h3><p class="role">${t.wangRole}</p><p>${t.wangBio}</p></div></article></section>`;
  if(page==='people')content+=`<div class="student-sections">${['Postdoc','Ph.D.','Master','Undergraduate','Visiting Student'].map(group=>`<section class="student-section"><h2 lang="en">${group}</h2><div class="student-grid">${students.filter(s=>s.group===group).map(s=>`<article class="student-card"><h3>${s.website?ext(s.website,`${s.en} (${s.zh})`):`${s.en} (${s.zh})`}</h3>${s.affiliation?`<p>${s.affiliation}</p>`:''}${(lang==='en'?s.directionEn:s.directionZh)?`<p>${lang==='en'?s.directionEn:s.directionZh}</p>`:''}</article>`).join('')}</div></section>`).join('')}</div>`;
- if(page==='research')content=`<div class="page-intro"><h1>${t.researchTitle}</h1></div><div class="project-list">${publications.map((p,i)=>`<article class="project-row${p.image?'':' project-row-text'}" id="${p.id}">${p.image?`<a class="project-image" href="${p.paper}" target="_blank" rel="noopener noreferrer" aria-label="${p.title}"><img src="${p.image}" alt="${p.imageAlt}" ${i>2?'loading="lazy"':''}></a>`:''}<div class="project-details"><h2>${ext(p.paper,p.title)}</h2><p class="project-authors">${p.authors.join(', ')}</p><p class="project-venue">${p.venue}${p.year?' · '+p.year:''}</p><div class="project-links">${[[p.project,lang==='en'?'Webpage':'项目主页'],[p.paper,lang==='en'?'Paper':'论文'],[p.code,lang==='en'?'Code':'代码']].filter(([url])=>url).map(([url,label])=>ext(url,label)).join('')}</div></div></article>`).join('')}</div>`;
+ if(page==='research')content=`<div class="page-intro"><h1>${t.researchTitle}</h1></div><nav class="research-jump-links project-links" aria-label="${lang==='en'?'Research categories':'研究分类'}">${researchCategories.map(c=>`<a href="#category-${c.id}" lang="en">${c.title}</a>`).join('')}</nav>${researchCategories.map(c=>`<section class="research-category" aria-labelledby="category-${c.id}"><h2 class="highlight-category-title" id="category-${c.id}"><span lang="en">${c.title}</span>${lang==='zh'?`<span class="highlight-category-translation">${c.zh}</span>`:''}</h2><div class="project-list">${publications.filter(p=>p.category===c.id).map((p,i)=>`<article class="project-row${p.image?'':' project-row-text'}" id="${p.id}">${p.image?`<a class="project-image" href="${p.paper}" target="_blank" rel="noopener noreferrer" aria-label="${p.title}"><img src="${p.image}" alt="${p.imageAlt}" ${i>2?'loading="lazy"':''}></a>`:''}<div class="project-details"><h3>${ext(p.paper,p.title)}</h3>${p.authors?.length?`<p class="project-authors">${p.authors.join(', ')}</p>`:''}${p.venue?`<p class="project-venue">${p.venue}${p.year?' · '+p.year:''}</p>`:''}<div class="project-links">${[[p.project,lang==='en'?'Webpage':'项目主页'],[p.paper,lang==='en'?'Paper':'论文'],[p.code,lang==='en'?'Code':'代码']].filter(([url])=>url).map(([url,label])=>ext(url,label)).join('')}</div></div></article>`).join('')}</div></section>`).join('')}`;
  if(page==='news'){
   const n=labNews[lang];
-  content=`<div class="page-intro"><h1>${t.nav[3]}</h1></div><article class="news-story" aria-labelledby="ciif-2026-title"><header class="news-story-heading"><p class="news-date">${n.date}</p><h2 id="ciif-2026-title">${n.title}</h2></header><div class="news-copy">${n.paragraphs.map(p=>`<p>${p}</p>`).join('')}</div><div class="news-gallery">${['team','robot-demo','visitors','interview'].map((name,i)=>`<a href="assets/news/ciif-2026/${name}.webp" target="_blank" rel="noopener noreferrer" aria-label="${n.photos[i]}"><img src="assets/news/ciif-2026/${name}.webp" alt="${n.photos[i]}" width="${name==='interview'?1080:name==='robot-demo'?640:1080}" height="${name==='interview'?1440:name==='robot-demo'?426:719}" loading="lazy"></a>`).join('')}</div></article>`;
+  content=`<div class="page-intro"><h1>${t.nav[3]}</h1></div><article class="news-story" aria-labelledby="ciif-2026-title"><header class="news-story-heading"><p class="news-date">${n.date}</p><h2 id="ciif-2026-title">${n.title}</h2></header><div class="news-copy">${n.paragraphs.map(p=>`<p>${p}</p>`).join('')}</div><div class="news-gallery">${['team','robot-demo','visitors','interview'].map((name,i)=>`<a href="assets/news/ciif-2026/${name}.webp" data-lightbox aria-haspopup="dialog" aria-label="${n.photos[i]}"><img src="assets/news/ciif-2026/${name}.webp" alt="${n.photos[i]}" width="${name==='interview'?1080:name==='robot-demo'?640:1080}" height="${name==='interview'?1440:name==='robot-demo'?426:719}" loading="lazy"></a>`).join('')}</div></article>`;
  }
  if(page==='contact')content=`<div class="page-intro"><h1>${t.contactTitle}</h1></div><div class="contact-content"><section class="contact-information"><dl class="contact-details"><div><dt>${t.email}</dt><dd><a href="mailto:ryang2@sjtu.edu.cn">ryang2@sjtu.edu.cn</a></dd></div><div><dt>${t.office}</dt><dd>${t.officeText}</dd></div><div><dt>${t.address}</dt><dd>${t.university}<br>${t.addressText}</dd></div></dl></section><section class="join-us"><h2 lang="en">Join us</h2><p>${t.joinText} <a href="mailto:ryang2@sjtu.edu.cn">ryang2@sjtu.edu.cn</a>${lang==='en'?'.':'。'}</p></section></div>`;
  const groupGallery=`<section class="group-gallery" aria-label="${lang==='en'?'Lab group photos':'实验室合照'}"><div class="highlight-grid" tabindex="0" role="region" aria-label="${lang==='en'?'Group photo carousel':'合照轮播'}">${[1,2,3].map(i=>`<img src="assets/group/${i}.webp" width="1707" height="1280" alt="${lang==='en'?'HCAI LAB group photo':'HCAI LAB 团队合照'} ${i}" draggable="false">`).join('')}</div><div class="highlight-dots">${[1,2,3].map(i=>`<button type="button" data-slide="${i-1}" aria-label="${lang==='en'?'Show photo':'查看合照'} ${i}" aria-pressed="${i===2}"><span></span></button>`).join('')}</div></section>`;
- const demoVideo=(i,label)=>{const asset=i===6?'video2door-overview':`feishu-${i}`;return `<video autoplay muted loop playsinline preload="metadata" poster="assets/highlights/${asset}.jpg" aria-label="${label}"><source src="assets/highlights/${asset}.mp4" type="video/mp4"></video>`};
- const highlightGroups=[
-  {id:'high-dynamic-robotics',title:'High-Dynamic Robotics',zh:'高动态机器人运动与操作',items:[
-   {video:2,label:'AcroMimic',paper:{title:'AcroMimic: Learning Humanoid Acrobatics on Trampoline through Coupled Robot-Environment Dynamics',paper:'https://openreview.net/forum?id=wvDO5m6bYi'}},
-   {video:4,label:'SpinSoft',paperId:'spinsoft'}
-  ]},
-  {id:'real-to-sim-to-real',title:'Real-to-Sim-to-Real',zh:'真实—仿真—真实',items:[
-   {video:5,label:'SimWeaver',paperId:'simweaver'},
-   {video:6,label:'Video2DoorTraversal',paperId:'video2door'}
-  ]}
- ];
- const highlightRow=item=>{const pub=item.paper||publications.find(p=>p.id===item.paperId);return `<article class="home-project"><div class="home-project-media">${demoVideo(item.video,item.label)}</div><div class="home-project-info"><h4>${ext(pub.paper,pub.title)}</h4>${pub.authors?.length?`<p class="home-project-authors">${pub.authors.join(', ')}</p>`:''}${pub.venue?`<p class="home-project-venue">${pub.venue}${pub.year?' · '+pub.year:''}</p>`:''}<div class="project-links">${[[pub.paper,lang==='en'?'Paper':'论文'],[pub.project,lang==='en'?'Webpage':'项目主页'],[pub.code,lang==='en'?'Code':'代码']].filter(([url])=>url).map(([url,label])=>ext(url,label)).join('')}</div></div></article>`};
+ const demoVideo=(i,label)=>{const asset=typeof i==='string'?i:i===6?'video2door-overview':`feishu-${i}`;return `<video autoplay muted loop playsinline preload="metadata" poster="assets/highlights/${asset}.jpg" aria-label="${label}"><source src="assets/highlights/${asset}.mp4" type="video/mp4"></video>`};
+ const highlightsByCategory={
+  manipulation:[{video:4,paperId:'spinsoft'},{video:5,paperId:'simweaver'},{paperId:'rgbench'}],
+  locomotion:[{video:2,paperId:'acromimic'},{video:'stairmaster',paperId:'stairmaster'}],
+  navigation:[{paperId:'i2o2i'},{video:6,paperId:'video2door'}],
+  application:[{paperId:'geov2v'},{paperId:'aads'},{paperId:'facescape'}]
+ };
+ const highlightGroups=researchCategories.map(c=>({...c,items:highlightsByCategory[c.id]}));
+ const highlightRow=item=>{const pub=publications.find(p=>p.id===item.paperId);return `<article class="home-project"><div class="home-project-media${item.video?'':' home-project-figure'}">${item.video?demoVideo(item.video,pub.title):`<a href="${pub.project||pub.paper}" target="_blank" rel="noopener noreferrer"><img src="${pub.image}" alt="${pub.imageAlt}" loading="lazy"></a>`}</div><div class="home-project-info"><h4>${ext(pub.paper,pub.title)}</h4>${pub.authors?.length?`<p class="home-project-authors">${pub.authors.join(', ')}</p>`:''}${pub.venue?`<p class="home-project-venue">${pub.venue}${pub.year?' · '+pub.year:''}</p>`:''}<div class="project-links">${[[pub.paper,lang==='en'?'Paper':'论文'],[pub.project,lang==='en'?'Webpage':'项目主页'],[pub.code,lang==='en'?'Code':'代码']].filter(([url])=>url).map(([url,label])=>ext(url,label)).join('')}</div></div></article>`};
  const home=page==='index'?`<main id="main" class="home-page">
   <section class="home-reel" aria-label="${lang==='en'?'Robot demonstrations':'机器人演示'}"><div class="highlight-grid" tabindex="0" role="region" aria-label="${lang==='en'?'Video carousel':'视频轮播'}">${[5,2,4,6].map((video,i)=>demoVideo(video,`${lang==='en'?'Robot demonstration':'机器人演示'} ${i+1}`)).join('')}</div><div class="highlight-dots">${[1,2,3,4].map(i=>`<button type="button" data-slide="${i-1}" aria-label="${lang==='en'?'Show video':'查看视频'} ${i}" aria-pressed="${i===2}"><span></span></button>`).join('')}</div></section>
   <section class="lab-intro" aria-label="${lang==='en'?'About HCAI LAB':'实验室简介'}"><div class="lab-intro-inner"><p>${labIntro[lang]}</p></div></section>
-  <section class="home-projects" aria-labelledby="highlights-title"><h2 id="highlights-title" lang="en">Highlights</h2>${highlightGroups.map(group=>`<section class="highlight-category" aria-labelledby="${group.id}"><h3 class="highlight-category-title" id="${group.id}"><span lang="en">${group.title}</span>${lang==='zh'?`<span class="highlight-category-translation">${group.zh}</span>`:''}</h3><div class="home-project-list">${group.items.map(highlightRow).join('')}</div></section>`).join('')}</section>
+  <section class="home-projects" aria-labelledby="highlights-title"><h2 id="highlights-title" lang="en">Highlights</h2>${highlightGroups.map(group=>`<section class="highlight-category" aria-labelledby="category-${group.id}"><h3 class="highlight-category-title" id="category-${group.id}"><span lang="en">${group.title}</span>${lang==='zh'?`<span class="highlight-category-translation">${group.zh}</span>`:''}</h3><div class="home-project-list">${group.items.map(highlightRow).join('')}</div></section>`).join('')}</section>
  </main>`:'';
- document.getElementById('app').innerHTML=header+(page==='index'?home:page==='people'?`<main id="main" class="people-page">${groupGallery}<div class="wrap">${content}</div></main>`:`<main id="main" class="wrap">${content}</main>`);
+ const lightbox=page==='news'?`<dialog class="photo-lightbox" aria-label="${lang==='en'?'Photo preview':'图片预览'}"><button class="photo-lightbox-close" type="button" aria-label="${lang==='en'?'Close photo':'关闭图片'}" autofocus><span aria-hidden="true">×</span></button><img alt=""></dialog>`:'';
+ document.getElementById('app').innerHTML=lightbox+header+(page==='index'?home:page==='people'?`<main id="main" class="people-page">${groupGallery}<div class="wrap">${content}</div></main>`:`<main id="main" class="wrap">${content}</main>`);
  document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;try{localStorage.setItem('hcai-language',lang)}catch{}const url=new URL(location.href);url.searchParams.set('lang',lang);history.replaceState(null,'',url);render()}));
 
+ const photoDialog=document.querySelector('.photo-lightbox');
+ if(photoDialog){
+  const preview=photoDialog.querySelector('img');
+  let photoTrigger=null;
+  document.querySelectorAll('[data-lightbox]').forEach(a=>a.addEventListener('click',e=>{
+   e.preventDefault();photoTrigger=a;
+   preview.src=a.href;preview.alt=a.querySelector('img').alt;
+   photoDialog.showModal();document.body.classList.add('photo-preview-open');
+  }));
+  photoDialog.querySelector('.photo-lightbox-close').addEventListener('click',()=>photoDialog.close());
+  photoDialog.addEventListener('click',e=>{if(e.target===photoDialog)photoDialog.close()});
+  photoDialog.addEventListener('close',()=>{
+   document.body.classList.remove('photo-preview-open');
+   preview.removeAttribute('src');photoTrigger?.focus();
+  });
+ }
  const track=document.querySelector('.highlight-grid');
  if(track){
   const slides=[...track.querySelectorAll('video, img')];

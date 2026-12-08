@@ -22,9 +22,9 @@ body:not([data-page=index]) .page-intro{padding-top:42px;margin-bottom:32px}body
 .person-profile{grid-template-columns:130px minmax(0,1fr);gap:28px;padding-top:26px}.portrait{width:130px;height:165px}.person-name{font-size:26px;margin:0 0 6px}.chinese-name{font-size:18px;margin-left:12px}.person-profile .role,.person-profile .fellow{font-size:16px}.person-profile .role{margin-bottom:14px}.person-profile .director-role{margin-bottom:2px}.person-profile .fellow{margin-bottom:14px}.person-profile .director-label{margin-bottom:8px}.person-profile p:last-child{margin-bottom:0}.faculty-section{margin-top:34px;padding-top:22px;margin-bottom:48px}.faculty-section>h2{font-size:24px;margin-bottom:22px}.faculty-profile{padding-top:0}@media(max-width:700px){.person-profile{grid-template-columns:110px minmax(0,1fr);gap:20px}.portrait{width:110px;height:140px}.person-name{font-size:22px}.person-profile .chinese-name{display:block;font-size:16px;margin:5px 0 0}.faculty-section{margin-top:30px;padding-top:22px;margin-bottom:36px}.faculty-profile .person-name{line-height:1.3}}
 
 /* Publication list: small paper figures and compact bibliographic details. */
-.project-list{display:grid;gap:30px;margin-bottom:70px;max-width:1120px}.project-row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:22px;align-items:start}.project-image{display:flex;width:180px;height:116px;align-items:center;justify-content:center;overflow:hidden;border-radius:5px}.project-image img{width:100%;height:100%;object-fit:contain}.project-details h2{font-size:18px;font-weight:600;letter-spacing:0;line-height:1.4;margin:0 0 3px;color:#292929}.project-details p{font-size:16px;line-height:1.5;margin:0;color:#606060}.project-links{display:flex;flex-wrap:wrap;gap:7px;font-size:16px;line-height:1.6;margin-top:2px;color:#333}.project-links a:hover{text-decoration:underline;text-underline-offset:4px}.project-links span{color:#777}
-@media(max-width:700px){.project-row{grid-template-columns:140px minmax(0,1fr);gap:18px}.project-image{width:140px;height:100px}.project-details h2{font-size:17px}.project-list{gap:30px}}
-@media(max-width:480px){.project-row{grid-template-columns:1fr;gap:12px}.project-image{width:180px;height:110px}.project-image-empty{display:none}.project-list{gap:32px;margin-bottom:42px}.project-details h2{font-size:18px}}
+.project-list{display:grid;gap:30px;margin-bottom:70px;max-width:1120px}.project-row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:22px;align-items:start}.project-image{display:flex;width:180px;height:116px;align-items:center;justify-content:center;overflow:hidden;border-radius:5px}.project-image img{width:100%;height:100%;object-fit:contain}.project-details :is(h2,h3){font-size:18px;font-weight:600;letter-spacing:0;line-height:1.4;margin:0 0 3px;color:#292929}.project-details p{font-size:16px;line-height:1.5;margin:0;color:#606060}.project-links{display:flex;flex-wrap:wrap;gap:7px;font-size:16px;line-height:1.6;margin-top:2px;color:#333}.project-links a:hover{text-decoration:underline;text-underline-offset:4px}.project-links span{color:#777}
+@media(max-width:700px){.project-row{grid-template-columns:140px minmax(0,1fr);gap:18px}.project-image{width:140px;height:100px}.project-details :is(h2,h3){font-size:17px}.project-list{gap:30px}}
+@media(max-width:480px){.project-row{grid-template-columns:1fr;gap:12px}.project-image{width:180px;height:110px}.project-image-empty{display:none}.project-list{gap:32px;margin-bottom:42px}.project-details :is(h2,h3){font-size:18px}}
 
 /* Contact and recruitment: a simple single-column page. */
 .contact-content{max-width:800px;margin-bottom:64px}.contact-information>h2{margin-bottom:8px}.contact-information .contact-details>div:first-child{border-top:0;padding-top:10px}.join-us{margin-top:34px}.join-us h2{margin-bottom:15px}.join-us p{max-width:760px;margin:0;line-height:1.8}.join-us a{color:var(--red);overflow-wrap:anywhere}.join-us a:hover{text-decoration:underline;text-underline-offset:3px}@media(max-width:700px){.contact-content{margin-bottom:40px}.join-us{margin-top:28px}}
@@ -132,3 +132,24 @@ body[data-page=index] .minimal-home{position:relative;isolation:isolate;overflow
 @media(min-width:1201px) and (max-width:1400px){.minimal-header{flex-wrap:wrap;gap:18px}.header-brand{width:100%}.minimal-controls{width:100%;justify-content:flex-end}}
 @media(max-width:850px){.news-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.news-gallery a{height:190px}.news-story-heading h2{font-size:25px}}
 @media(max-width:650px){.minimal-controls{flex-wrap:wrap;row-gap:8px}.minimal-header nav{flex-wrap:wrap;gap:8px 16px}.news-story{padding-top:22px;margin-bottom:52px}.news-copy p{font-size:16px;line-height:1.85}.news-gallery{gap:12px;margin-top:24px}.news-gallery a{height:140px}.news-story-heading h2{font-size:23px}}
+
+/* Research categories share the homepage hierarchy. */
+.research-jump-links{gap:10px;margin:0 0 36px;padding:0;flex-wrap:wrap}
+.research-category{padding-top:26px;border-top:1px solid #d8dadd;margin-bottom:46px}
+.research-category .highlight-category-title{scroll-margin-top:28px}
+.research-category .project-list{margin-bottom:0}
+.home-project-figure{background:#fff;border-radius:0}
+.home-project-figure img{width:100%;max-height:330px;object-fit:contain}
+@media(max-width:650px){.research-category{padding-top:22px;margin-bottom:34px}.research-jump-links{gap:8px;margin-bottom:28px}.home-project-figure img{max-height:240px}}
+
+/* In-page photo preview: a visible close button, Escape and backdrop dismissal. */
+body.photo-preview-open{overflow:hidden}
+.photo-lightbox{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:72px 36px 36px;border:0;background:transparent;color:#fff}
+.photo-lightbox[open]{display:flex;align-items:center;justify-content:center}
+.photo-lightbox::backdrop{background:rgba(0,0,0,.93)}
+.photo-lightbox>img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.photo-lightbox-close{position:absolute;top:18px;right:22px;z-index:1;display:grid;place-items:center;width:46px;height:46px;padding:0;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:#222;color:#fff;font:36px/1 Arial,sans-serif;cursor:pointer}
+.photo-lightbox-close:hover{background:#444}
+.photo-lightbox-close:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.news-gallery a{cursor:zoom-in}
+@media(max-width:650px){.photo-lightbox{padding:76px 16px 24px}.photo-lightbox-close{top:16px;right:16px}}

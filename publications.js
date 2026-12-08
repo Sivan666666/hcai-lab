@@ -1,5 +1,14 @@
 const publications = [
   {
+    "id": "acromimic",
+    "title": "AcroMimic: Learning Humanoid Acrobatics on Trampoline through Coupled Robot-Environment Dynamics",
+    "authors": [],
+    "paper": "https://openreview.net/forum?id=wvDO5m6bYi",
+    "image": "assets/highlights/feishu-2.jpg",
+    "imageAlt": "AcroMimic humanoid robot performing acrobatics on a trampoline",
+    "category": "locomotion"
+  },
+  {
     "id": "spinsoft",
     "title": "SpinSoft: Residual Policy Learning From Motion Imitation for Continuous Highly Dynamic Cloth Manipulation",
     "authors": [
@@ -18,7 +27,8 @@ const publications = [
     "year": 2026,
     "paper": "https://doi.org/10.1109/LRA.2026.3746034",
     "image": "assets/papers/spinsoft.webp",
-    "imageAlt": "SpinSoft: real robot spinning four handkerchiefs with different materials and shapes"
+    "imageAlt": "SpinSoft: real robot spinning four handkerchiefs with different materials and shapes",
+    "category": "manipulation"
   },
   {
     "id": "i2o2i",
@@ -45,7 +55,8 @@ const publications = [
     "project": "https://i2o2i-nav.github.io/",
     "code": "https://github.com/i2o2i-nav/i2o2i_nav",
     "image": "assets/papers/i2o2i.webp",
-    "imageAlt": "Figure 1"
+    "imageAlt": "Figure 1",
+    "category": "navigation"
   },
   {
     "id": "geov2v",
@@ -64,7 +75,8 @@ const publications = [
     "paper": "https://doi.org/10.1007/978-3-032-37044-0_36",
     "project": "https://xiyuche.github.io/GeoV2V/",
     "image": "assets/papers/geov2v.webp",
-    "imageAlt": "Figure 1: method overview and driving-scene generation results"
+    "imageAlt": "Figure 1: method overview and driving-scene generation results",
+    "category": "application"
   },
   {
     "id": "video2door",
@@ -87,7 +99,8 @@ const publications = [
     "paper": "https://arxiv.org/abs/2608.20251",
     "project": "https://video2doortraversal.github.io/",
     "image": "assets/papers/video2door.webp",
-    "imageAlt": "Figure 1"
+    "imageAlt": "Figure 1",
+    "category": "navigation"
   },
   {
     "id": "tracegs",
@@ -105,7 +118,8 @@ const publications = [
     "paper": "https://arxiv.org/abs/2608.10286",
     "project": "https://linlianjiang.github.io/trace-gs/",
     "image": "assets/papers/tracegs.webp",
-    "imageAlt": "TRACE-GS on-policy restoration and sparse-view reconstruction comparison"
+    "imageAlt": "TRACE-GS on-policy restoration and sparse-view reconstruction comparison",
+    "category": "application"
   },
   {
     "id": "dart",
@@ -120,7 +134,8 @@ const publications = [
     "year": 2026,
     "paper": "https://proceedings.mlr.press/v306/hu26aw.html",
     "image": "assets/papers/dart.webp",
-    "imageAlt": "DART qualitative examples of responses from four multimodal models"
+    "imageAlt": "DART qualitative examples of responses from four multimodal models",
+    "category": "application"
   },
   {
     "id": "stairmaster",
@@ -140,7 +155,8 @@ const publications = [
     "paper": "https://arxiv.org/abs/2606.25765",
     "project": "https://sivan666666.github.io/StairMaster/",
     "image": "assets/papers/stairmaster.webp",
-    "imageAlt": "Figure 1"
+    "imageAlt": "Figure 1",
+    "category": "locomotion"
   },
   {
     "id": "simweaver",
@@ -166,7 +182,8 @@ const publications = [
     "project": "https://simweaver.github.io/",
     "code": "https://github.com/simWeaver/SimWeaver",
     "image": "assets/papers/simweaver.webp",
-    "imageAlt": "Figure 1"
+    "imageAlt": "Figure 1",
+    "category": "manipulation"
   },
   {
     "id": "rgbench",
@@ -187,7 +204,8 @@ const publications = [
     "project": "https://rgbench.github.io/",
     "code": "https://github.com/hwk0809/RGBench",
     "image": "assets/papers/rgbench.webp",
-    "imageAlt": "Figure 1"
+    "imageAlt": "Figure 1",
+    "category": "manipulation"
   },
   {
     "id": "iemformer",
@@ -202,7 +220,8 @@ const publications = [
     "year": 2025,
     "paper": "https://ieeexplore.ieee.org/document/11239430",
     "image": "assets/papers/iemformer.webp",
-    "imageAlt": "Figure 1: overall architecture of IEMFormer"
+    "imageAlt": "Figure 1: overall architecture of IEMFormer",
+    "category": "application"
   },
   {
     "id": "abfe-net",
@@ -218,7 +237,8 @@ const publications = [
     "year": 2025,
     "paper": "https://ieeexplore.ieee.org/document/11223787",
     "image": "assets/papers/abfe-net.webp",
-    "imageAlt": "Figure 1: overall architecture of ABFE-Net"
+    "imageAlt": "Figure 1: overall architecture of ABFE-Net",
+    "category": "application"
   },
   {
     "id": "llmamba-net",
@@ -233,7 +253,8 @@ const publications = [
     "year": 2025,
     "paper": "https://link.springer.com/chapter/10.1007/978-981-95-5676-2_29",
     "image": "assets/papers/llmamba-net.webp",
-    "imageAlt": "Figure 1: overall architecture of LLMamba-Net"
+    "imageAlt": "Figure 1: overall architecture of LLMamba-Net",
+    "category": "application"
   },
   {
     "id": "facescape",
@@ -255,7 +276,8 @@ const publications = [
     "paper": "https://doi.org/10.1109/TPAMI.2023.3307338",
     "project": "https://nju-3dv.github.io/projects/FaceScape/",
     "image": "assets/papers/facescape.webp",
-    "imageAlt": "FaceScape dataset and detailed riggable face prediction from the official project page"
+    "imageAlt": "FaceScape dataset and detailed riggable face prediction from the official project page",
+    "category": "application"
   },
   {
     "id": "eco-driving",
@@ -273,7 +295,8 @@ const publications = [
     "year": 2022,
     "paper": "https://doi.org/10.1016/j.trc.2022.103863",
     "image": "assets/papers/eco-driving.webp",
-    "imageAlt": "Figure 1: multi-lane eco-driving scenario and integrated decision and control framework"
+    "imageAlt": "Figure 1: multi-lane eco-driving scenario and integrated decision and control framework",
+    "category": "application"
   },
   {
     "id": "point-cloud-video-detection",
@@ -289,7 +312,8 @@ const publications = [
     "year": 2021,
     "paper": "https://doi.org/10.1109/TPAMI.2021.3125981",
     "image": "assets/papers/point-cloud-video-detection.webp",
-    "imageAlt": "Figure 1: single-frame and video object detection in LiDAR point clouds"
+    "imageAlt": "Figure 1: single-frame and video object detection in LiDAR point clouds",
+    "category": "application"
   },
   {
     "id": "detailed-avatar",
@@ -307,7 +331,8 @@ const publications = [
     "paper": "https://arxiv.org/abs/2108.02931",
     "code": "https://github.com/zhuhao-nju/hmd",
     "image": "assets/papers/detailed-avatar.webp",
-    "imageAlt": "Figure 1: recovering a detailed textured avatar from a single photograph"
+    "imageAlt": "Figure 1: recovering a detailed textured avatar from a single photograph",
+    "category": "application"
   },
   {
     "id": "car-parsing",
@@ -325,7 +350,8 @@ const publications = [
     "year": 2021,
     "paper": "https://doi.org/10.1109/TPAMI.2021.3064837",
     "image": "assets/papers/car-parsing.webp",
-    "imageAlt": "Figure 1: part-level car pose and shape estimation, from the authors’ preprint"
+    "imageAlt": "Figure 1: part-level car pose and shape estimation, from the authors’ preprint",
+    "category": "application"
   },
   {
     "id": "salient-object-survey",
@@ -343,7 +369,8 @@ const publications = [
     "paper": "https://arxiv.org/abs/1904.09146",
     "code": "https://github.com/wenguanwang/SODsurvey",
     "image": "assets/papers/salient-object-survey.webp",
-    "imageAlt": "Figure 1: chronology of salient object detection methods"
+    "imageAlt": "Figure 1: chronology of salient object detection methods",
+    "category": "application"
   },
   {
     "id": "plane-segmentation",
@@ -356,7 +383,8 @@ const publications = [
     ],
     "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 43 (11), 3991–4007",
     "year": 2020,
-    "paper": "https://doi.org/10.1109/TPAMI.2020.2994935"
+    "paper": "https://doi.org/10.1109/TPAMI.2020.2994935",
+    "category": "application"
   },
   {
     "id": "cspn",
@@ -371,7 +399,8 @@ const publications = [
     "paper": "https://arxiv.org/abs/1810.02695",
     "code": "https://github.com/XinJCheng/CSPN",
     "image": "assets/papers/cspn.webp",
-    "imageAlt": "Figure 1: depth completion and stereo depth estimation results"
+    "imageAlt": "Figure 1: depth completion and stereo depth estimation results",
+    "category": "application"
   },
   {
     "id": "aads",
@@ -396,7 +425,8 @@ const publications = [
     "year": 2019,
     "paper": "https://doi.org/10.1126/scirobotics.aaw0863",
     "image": "assets/papers/aads.webp",
-    "imageAlt": "AADS synthesized driving images, semantic annotations, LiDAR and trajectories from Figure 1"
+    "imageAlt": "AADS synthesized driving images, semantic annotations, LiDAR and trajectories from Figure 1",
+    "category": "application"
   },
   {
     "id": "salient-fixations",
@@ -410,6 +440,7 @@ const publications = [
     ],
     "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence 42 (8), 1913–1927",
     "year": 2019,
-    "paper": "https://doi.org/10.1109/TPAMI.2019.2905607"
+    "paper": "https://doi.org/10.1109/TPAMI.2019.2905607",
+    "category": "application"
   }
 ];
