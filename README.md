@@ -20,3 +20,5 @@ Research figures and videos belong to their respective authors. Institutional br
 Research papers use the four categories in `publications.js`; homepage selections are configured in `app.js`. News photos open in a dismissible in-page dialog.
 
 The StairMaster highlight is an 11-second excerpt (00:00–00:11) of the official project video at https://sivan666666.github.io/StairMaster/static/videos/submit_video3.mp4, encoded at 1280×720 without audio for muted looping playback.
+
+The I2O2I-Nav highlight is a 30-second excerpt (01:32–02:02) of https://i2o2i-nav.github.io/assets/videos/navigation-demo.mp4. It shows the project’s trajectory-following demonstration, not a MODULAR-Agent evaluation rollout; original playback-speed labels are retained. `researchVisible: false` hides a paper only from Research while allowing homepage highlights.

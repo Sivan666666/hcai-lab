@@ -6,7 +6,8 @@ const publications = [
     "paper": "https://openreview.net/forum?id=wvDO5m6bYi",
     "image": "assets/highlights/feishu-2.jpg",
     "imageAlt": "AcroMimic humanoid robot performing acrobatics on a trampoline",
-    "category": "locomotion"
+    "category": "locomotion",
+    "researchVisible": false
   },
   {
     "id": "spinsoft",
