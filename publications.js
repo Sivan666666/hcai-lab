@@ -22,8 +22,8 @@ const publications = [
     "year": 2026,
     "paper": "https://arxiv.org/abs/2611.31577",
     "project": "https://fabricbench.github.io/",
-    "image": "assets/papers/fabricbench.webp",
-    "imageAlt": "Two simulated robot arms manipulating a piece of fabric on a table",
+    "image": "assets/papers/fabricbench-asset-gallery.webp",
+    "imageAlt": "FabricBench asset gallery showing rows of simulated garments and bags",
     "category": "manipulation"
   },
   {
