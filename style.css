@@ -163,3 +163,6 @@ body.photo-preview-open{overflow:hidden}
 @media(max-width:1500px){.header-brand{--identity-height:44px;gap:24px}}
 @media(max-width:850px){.header-brand{--identity-height:clamp(30px,5.2vw,42px);gap:22px}}
 @media(max-width:550px){.header-brand{--identity-height:clamp(27px,8.5vw,38px);align-items:flex-start;gap:16px}}
+
+/* Application demonstrations without accompanying paper details. */
+.home-project-standalone{display:block;width:100%;max-width:760px}
