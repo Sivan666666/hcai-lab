@@ -30,3 +30,7 @@ The homepage 3DGS section uses the complete user-provided `AAAI 2027-TRACE-GS.mp
 Video2DoorTraversal uses `video2door-overview-cropped.mp4`: its constant 54-pixel top and bottom letterbox bars are removed (1728×1080 → 1728×972, 16:9). Full duration, content width and original audio are retained; the same cropped asset is used by the carousel and Manipulation highlight.
 
 The contact page NeoWa photo is sourced from https://neowa.ai/assets/hero-robot.webp?v=20261202 and resized without cropping to 960×540. Its original NeoWa branding is retained, and the image links to https://neowa.ai/.
+
+The active I2O2I-Nav clip is `i2o2i-navigation-trimmed.mp4`: the first 7 seconds of the previous 30-second excerpt (all of its x8 segment) are removed. The remaining 23 seconds retain the original x2 and real-time speed labels.
+
+The active Video2DoorTraversal clip is `video2door-demo.mp4`: title frames 3–53 (00:00.100–00:01.800) and four-panel demonstration frames 183–640 (00:06.100–00:21.367) from `video2door-overview-cropped.mp4`. It omits the “No Human Demonstration” slide, Related Works, and Our Pipeline sections; the 16:9 border-free image and demonstration's final result overlay are retained. Both the carousel and project row use this edit. Original longer assets remain as editing sources.
