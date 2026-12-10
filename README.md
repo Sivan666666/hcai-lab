@@ -28,3 +28,5 @@ The header logo retains the red/black, two-line composition selected at https://
 The homepage 3DGS section uses the complete user-provided `AAAI 2027-TRACE-GS.mp4` (240 seconds) and `ECCV2026-GeoV2V.mp4` (89 seconds) from `/home/sivan/Documents/lab_pr/归档`. Both are remuxed with faststart, retain their original 1920×1080 video, and play muted on a loop. Titles and resource links reuse the existing publication records; filenames alone do not change publication metadata.
 
 Video2DoorTraversal uses `video2door-overview-cropped.mp4`: its constant 54-pixel top and bottom letterbox bars are removed (1728×1080 → 1728×972, 16:9). Full duration, content width and original audio are retained; the same cropped asset is used by the carousel and Manipulation highlight.
+
+The contact page NeoWa photo is sourced from https://neowa.ai/assets/hero-robot.webp?v=20261202 and resized without cropping to 960×540. Its original NeoWa branding is retained, and the image links to https://neowa.ai/.

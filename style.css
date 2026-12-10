@@ -175,3 +175,9 @@ body.photo-preview-open{overflow:hidden}
 .friendly-links a{color:var(--red);text-decoration:none}
 .friendly-links a:hover{text-decoration:underline;text-underline-offset:3px}
 .friendly-links li span{color:#666;font-size:15px}
+
+.friendly-links .partner-link{display:grid;grid-template-columns:260px minmax(0,1fr);align-items:center;gap:24px}
+.partner-photo{display:block;overflow:hidden;border-radius:6px}
+.partner-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}
+.partner-link-info{display:grid;gap:8px}
+@media(max-width:550px){.friendly-links .partner-link{grid-template-columns:1fr;gap:14px}.partner-photo{width:min(100%,320px)}}
