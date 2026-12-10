@@ -236,6 +236,7 @@ const researchCategories=[
  {id:'manipulation',title:'Manipulation',zh:'操作'},
  {id:'locomotion',title:'Locomotion',zh:'运动'},
  {id:'navigation',title:'Navigation',zh:'导航'},
+ {id:'3dgs',title:'3DGS'},
  {id:'application',title:'Application',zh:'应用'}
 ];
 const pageNames=['index','people','research','news','contact'];
@@ -266,6 +267,7 @@ function render(){
   manipulation:[{video:'fabricbench-pan',paperId:'fabricbench'},{video:4,paperId:'spinsoft'},{video:5,paperId:'simweaver'},{video:6,paperId:'video2door'}],
   locomotion:[{video:2,paperId:'acromimic'},{video:'stairmaster',paperId:'stairmaster'}],
   navigation:[{video:'i2o2i-navigation',paperId:'i2o2i'}],
+  '3dgs':[{video:'tracegs',paperId:'tracegs'},{video:'geov2v',paperId:'geov2v'}],
   application:[{video:'comac',label:'COMAC'}]
  };
  const highlightGroups=researchCategories.map(c=>({...c,items:highlightsByCategory[c.id]}));
@@ -273,7 +275,7 @@ function render(){
  const home=page==='index'?`<main id="main" class="home-page">
   <section class="home-reel" aria-label="${lang==='en'?'Robot demonstrations':'机器人演示'}"><div class="highlight-grid" tabindex="0" role="region" aria-label="${lang==='en'?'Video carousel':'视频轮播'}">${[5,2,4,6].map((video,i)=>demoVideo(video,`${lang==='en'?'Robot demonstration':'机器人演示'} ${i+1}`)).join('')}</div><div class="highlight-dots">${[1,2,3,4].map(i=>`<button type="button" data-slide="${i-1}" aria-label="${lang==='en'?'Show video':'查看视频'} ${i}" aria-pressed="${i===2}"><span></span></button>`).join('')}</div></section>
   <section class="lab-intro" aria-label="${lang==='en'?'About HCAI LAB':'实验室简介'}"><div class="lab-intro-inner"><p>${labIntro[lang]}</p></div></section>
-  <section class="home-projects" aria-labelledby="highlights-title"><h2 id="highlights-title" lang="en">Highlights</h2>${highlightGroups.map(group=>`<section class="highlight-category" aria-labelledby="category-${group.id}"><h3 class="highlight-category-title" id="category-${group.id}"><span lang="en">${group.title}</span>${lang==='zh'?`<span class="highlight-category-translation">${group.zh}</span>`:''}</h3><div class="home-project-list">${group.items.map(highlightRow).join('')}</div></section>`).join('')}</section>
+  <section class="home-projects" aria-labelledby="highlights-title"><h2 id="highlights-title" lang="en">Highlights</h2>${highlightGroups.map(group=>`<section class="highlight-category" aria-labelledby="category-${group.id}"><h3 class="highlight-category-title" id="category-${group.id}"><span lang="en">${group.title}</span>${lang==='zh'&&group.zh?`<span class="highlight-category-translation">${group.zh}</span>`:''}</h3><div class="home-project-list">${group.items.map(highlightRow).join('')}</div></section>`).join('')}</section>
  </main>`:'';
  const lightbox=page==='news'?`<dialog class="photo-lightbox" aria-label="${lang==='en'?'Photo preview':'图片预览'}"><button class="photo-lightbox-close" type="button" aria-label="${lang==='en'?'Close photo':'关闭图片'}" autofocus><span aria-hidden="true">×</span></button><img alt=""></dialog>`:'';
  document.getElementById('app').innerHTML=lightbox+header+(page==='index'?home:page==='people'?`<main id="main" class="people-page">${groupGallery}<div class="wrap">${content}</div></main>`:`<main id="main" class="wrap">${content}</main>`);
