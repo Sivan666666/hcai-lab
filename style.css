@@ -166,3 +166,12 @@ body.photo-preview-open{overflow:hidden}
 
 /* Application demonstrations without accompanying paper details. */
 .home-project-standalone{display:block;width:100%;max-width:760px}
+
+/* Compact external resources below the contact and recruitment details. */
+.friendly-links{margin-top:40px;padding-top:28px;border-top:1px solid var(--line,#e5e5e5)}
+.friendly-links h2{margin:0 0 18px}
+.friendly-links ul{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.friendly-links li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 20px}
+.friendly-links a{color:var(--red);text-decoration:none}
+.friendly-links a:hover{text-decoration:underline;text-underline-offset:3px}
+.friendly-links li span{color:#666;font-size:15px}
